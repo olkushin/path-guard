@@ -1,0 +1,6 @@
+# PATH Guard configuration.
+# Place beside path_guard.sh or set PATH_GUARD_CONFIG.
+
+[path_guard]
+warn_missing = true
+quiet = false
