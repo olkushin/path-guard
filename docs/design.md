@@ -19,7 +19,7 @@ The `[path_guard]` table accepts two booleans:
 - `warn_missing`: report directories that do not exist.
 - `quiet`: suppress missing-directory reports even when `warn_missing` is true.
 
-Values are bare TOML booleans. The reader intentionally handles only flat keys in the `[path_guard]` table.
+Values are bare TOML booleans. The reader intentionally handles only flat keys in the `[path_guard]` table; nested TOML tables are ignored.
 
 ## Failure modes
 
